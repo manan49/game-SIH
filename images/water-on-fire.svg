@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Bucket -->
+  <path d="M50,80 L70,150 L130,150 L150,80 Z" fill="#555"/>
+  
+  <!-- Water -->
+  <path d="M60,90 L75,140 L125,140 L140,90 Z" fill="#3498db"/>
+  
+  <!-- Water drops -->
+  <path d="M100,50 Q90,70 100,90 Q110,70 100,50 Z" fill="#3498db"/>
+  <path d="M80,60 Q70,80 80,100 Q90,80 80,60 Z" fill="#3498db"/>
+  <path d="M120,60 Q110,80 120,100 Q130,80 120,60 Z" fill="#3498db"/>
+</svg>

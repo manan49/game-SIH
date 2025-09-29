@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Kitchen background -->
+  <rect x="0" y="0" width="400" height="300" fill="#f5f5f5"/>
+  <rect x="50" y="100" width="300" height="200" fill="#e0e0e0"/>
+  
+  <!-- Stove -->
+  <rect x="150" y="150" width="100" height="80" fill="#555"/>
+  <circle cx="175" cy="170" r="15" fill="#333"/>
+  <circle cx="225" cy="170" r="15" fill="#333"/>
+  
+  <!-- Pot with fire -->
+  <rect x="165" y="140" width="70" height="40" fill="#777"/>
+  
+  <!-- Fire -->
+  <path d="M180,140 Q200,100 220,140" fill="none" stroke="#ff4500" stroke-width="5"/>
+  <path d="M190,140 Q200,90 210,140" fill="none" stroke="#ff4500" stroke-width="5"/>
+  <path d="M170,140 Q200,80 230,140" fill="none" stroke="#ff4500" stroke-width="5"/>
+  <ellipse cx="200" cy="130" rx="30" ry="10" fill="#ff4500"/>
+  
+  <!-- Cabinet above -->
+  <rect x="150" y="50" width="100" height="60" fill="#a67c52"/>
+  
+  <!-- Fire reaching cabinet -->
+  <path d="M200,130 Q200,80 200,50" fill="none" stroke="#ff4500" stroke-width="3"/>
+  <path d="M190,130 Q195,90 195,60" fill="none" stroke="#ff4500" stroke-width="2"/>
+  <path d="M210,130 Q205,90 205,60" fill="none" stroke="#ff4500" stroke-width="2"/>
+</svg>

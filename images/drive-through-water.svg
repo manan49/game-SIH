@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Water -->
+  <rect x="0" y="120" width="200" height="80" fill="#3498db"/>
+  
+  <!-- Car -->
+  <rect x="50" y="100" width="100" height="40" rx="10" fill="#e74c3c"/>
+  <rect x="70" y="80" width="60" height="30" rx="5" fill="#e74c3c"/>
+  <circle cx="70" cy="140" r="15" fill="#2c3e50"/>
+  <circle cx="130" cy="140" r="15" fill="#2c3e50"/>
+  
+  <!-- Water splashes -->
+  <path d="M40,120 Q50,100 60,120" fill="none" stroke="#2980b9" stroke-width="2"/>
+  <path d="M140,120 Q150,100 160,120" fill="none" stroke="#2980b9" stroke-width="2"/>
+</svg>

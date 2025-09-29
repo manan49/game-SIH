@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Door -->
+  <rect x="60" y="40" width="80" height="120" fill="#a67c52"/>
+  <rect x="70" y="50" width="60" height="100" fill="#d4a76a"/>
+  
+  <!-- Door handle -->
+  <circle cx="120" cy="100" r="5" fill="#555"/>
+  
+  <!-- Running person -->
+  <circle cx="100" cy="80" r="10" fill="#3498db"/>
+  <line x1="100" y1="90" x2="100" y2="120" stroke="#3498db" stroke-width="4"/>
+  <line x1="100" y1="100" x2="80" y2="90" stroke="#3498db" stroke-width="4"/>
+  <line x1="100" y1="100" x2="120" y2="90" stroke="#3498db" stroke-width="4"/>
+  <line x1="100" y1="120" x2="85" y2="140" stroke="#3498db" stroke-width="4"/>
+  <line x1="100" y1="120" x2="115" y2="140" stroke="#3498db" stroke-width="4"/>
+  
+  <!-- Exit sign -->
+  <rect x="80" y="30" width="40" height="15" fill="#27ae60"/>
+  <text x="85" y="42" font-family="Arial" font-size="12" fill="white">EXIT</text>
+</svg>

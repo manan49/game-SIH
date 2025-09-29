@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disaster Response Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Disaster Response Challenge</h1>
+        
+        <div class="score-container">
+            <p>Score: <span id="score">0</span></p>
+        </div>
+        
+        <div class="options-container">
+            <div class="option" id="option1" onclick="checkAnswer(0)">
+                <img src="images/kitchen-fire-solution.svg" alt="Option 1">
+                <p>Fire Blanket/Pot Lid</p>
+            </div>
+            <div class="option" id="option2" onclick="checkAnswer(1)">
+                <img src="images/water-on-fire.svg" alt="Option 2">
+                <p>Water</p>
+            </div>
+            <div class="option" id="option3" onclick="checkAnswer(2)">
+                <img src="images/fire-extinguisher.svg" alt="Option 3">
+                <p>Fire Extinguisher</p>
+            </div>
+            <div class="option" id="option4" onclick="checkAnswer(3)">
+                <img src="images/escape.svg" alt="Option 4">
+                <p>Escape</p>
+            </div>
+        </div>
+        
+        <div class="disaster-scene">
+            <img src="images/kitchen-fire.svg" alt="Disaster Scene" id="disaster-image">
+            <h2 id="disaster-title">Kitchen Grease Fire</h2>
+            <p id="disaster-description">A small kitchen with a grease fire burning in a pot on the stovetop. Flames are reaching the cabinet above.</p>
+        </div>
+        
+        <div class="feedback-container" id="feedback">
+            <p id="feedback-text"></p>
+            <button id="next-btn" onclick="nextQuestion()">Next Question</button>
+        </div>
+        
+        <div class="results-container" id="results" style="display: none;">
+            <h2>Final Results</h2>
+            <p>Your score: <span id="final-score">0</span></p>
+            <button onclick="restartGame()">Play Again</button>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
